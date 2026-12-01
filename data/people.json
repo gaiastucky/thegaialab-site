@@ -234,6 +234,14 @@
    "is_bio": false
   },
   {
+   "name": "Kate Arutyunova",
+   "role": "UROP (2026)",
+   "project": "Tracing Mars's lost rivers with ML",
+   "photo": "assets/people/kate-1.jpg",
+   "photo2": "assets/people/kate-2.jpg",
+   "is_bio": false
+  },
+  {
    "name": "Deepali Singh",
    "role": "Visiting Postdoc (2026)",
    "project": "Wet-dry cycles in Martian paleolakes",
